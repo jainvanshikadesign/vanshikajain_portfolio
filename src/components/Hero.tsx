@@ -12,7 +12,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="md:min-h-[85vh] flex flex-col justify-center px-6 md:px-8 max-w-7xl mx-auto py-0 md:py-12 relative overflow-hidden"
+      className="md:min-h-[85vh] flex flex-col justify-center px-6 md:px-8 max-w-7xl mx-auto pt-6 pb-12 md:py-12 relative overflow-hidden"
     >
       {/* Decorative background grid elements or details */}
       <div className="absolute right-0 top-1/4 w-72 h-72 bg-white/2 rounded-full blur-3xl pointer-events-none" />
