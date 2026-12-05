@@ -64,11 +64,13 @@ export default function Footer() {
               LinkedIn
             </a>
             <a
-              id="footer-link-instagram"
-              href="#"
+              id="footer-link-pinterest"
+              href="https://in.pinterest.com/jainvanshikadesign/"
+              target="_blank"
+              rel="noreferrer"
               className="text-brand-text-muted hover:text-white transition-colors uppercase"
             >
-              Instagram
+              Pinterest
             </a>
           </div>
 

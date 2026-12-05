@@ -22,7 +22,7 @@ export default function Portfolio() {
     return () => window.removeEventListener('keydown', onKey);
   }, [lightbox]);
 
-  const isAd = activeProject?.category === 'Advertisement';
+  const isAd = activeProject?.category === 'Advertisement' || activeProject?.category === 'Case Study';
 
   const categories = ['All', 'Branding', 'Advertisement', 'Case Study'];
 
@@ -219,9 +219,9 @@ export default function Portfolio() {
               <div className="overflow-y-auto flex-grow">
                 {/* Hero / Main Mockup */}
                 <div className="aspect-[16/9] w-full relative bg-zinc-950 border-b border-brand-border overflow-hidden">
-                  {modalTab !== 'brand-assets' ? (
+                  {modalTab !== 'brand-assets' || activeProject.conceptImg ? (
                     <img
-                      src={activeProject.imageUrl}
+                      src={modalTab === 'brand-assets' ? activeProject.conceptImg : activeProject.imageUrl}
                       alt={activeProject.title}
                       referrerPolicy="no-referrer"
                       className="w-full h-full object-cover"
@@ -370,6 +370,7 @@ export default function Portfolio() {
                           </ul>
                         </div>
 
+
                         {/* Solutions list */}
                         <div className="space-y-3">
                           <h4 className="font-mono text-xs font-bold text-white tracking-widest uppercase border-b border-brand-border/40 pb-2">
@@ -414,18 +415,8 @@ export default function Portfolio() {
                         </div>
 
                         <div className="space-y-1">
-                          <span className="text-[10px] font-mono text-brand-text-muted block uppercase">
-                            {activeProject.duration ? 'Duration' : 'Core Deliverables'}
-                          </span>
-                          {activeProject.duration ? (
-                            <span className="text-sm font-semibold text-white">{activeProject.duration}</span>
-                          ) : (
-                            <div className="flex flex-wrap gap-1.5 pt-1">
-                              {(activeProject.deliverables ?? ['Monogram Design', 'Corporate System', 'Press Guidelines']).map((d: string) => (
-                                <span key={d} className="text-xs bg-white/5 border border-white/10 px-2.5 py-1 rounded text-zinc-300">{d}</span>
-                              ))}
-                            </div>
-                          )}
+                          <span className="text-[10px] font-mono text-brand-text-muted block uppercase">Duration</span>
+                          <span className="text-sm font-semibold text-white">{activeProject.duration ?? '—'}</span>
                         </div>
                       </div>
                     </div>
@@ -467,15 +458,6 @@ export default function Portfolio() {
                   ) : (
                     /* BRAND ASSETS & SLIDER WORKSPACE */
                     <div className="space-y-8">
-                      {/* Explainer note */}
-                      <div className="flex items-start gap-3 p-4 bg-zinc-900/50 border border-brand-border rounded-xl">
-                        <Split className="w-5 h-5 text-zinc-400 shrink-0 mt-0.5" />
-                        <div className="text-xs text-brand-text-muted space-y-1">
-                          <p className="font-semibold text-white">Interactive Case-Study Slider</p>
-                          <p>Drag or move the handles on the image canvas above to slide between the initial raw sketching design concept and the fully rendered digital brand mockup asset.</p>
-                        </div>
-                      </div>
-
                       {/* Mockup gallery (only for projects that have mockups) */}
                       {activeProject.mockups && activeProject.mockups.length > 0 && (
                         <div className="space-y-4">

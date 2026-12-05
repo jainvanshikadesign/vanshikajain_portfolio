@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Palette, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useJourneyRoute } from '../useJourneyRoute';
 
@@ -65,12 +65,11 @@ export default function Header({ activeSection }: HeaderProps) {
           }}
           className="flex items-center gap-2.5 group cursor-pointer text-left focus:outline-none"
         >
-          <div className="p-2 rounded-lg bg-white/5 border border-white/10 group-hover:bg-white group-hover:text-black transition-all duration-300">
-            <Palette className="w-5 h-5 text-white group-hover:text-black transition-colors" />
-          </div>
-          <span className="font-display text-lg font-bold tracking-widest text-white group-hover:text-brand-text-muted transition-colors">
-            VANSHIKA
-          </span>
+          <img
+            src="/logo.png"
+            alt="Vanshika"
+            className="h-9 md:h-10 w-auto opacity-95 group-hover:opacity-70 transition-opacity duration-300"
+          />
         </button>
 
         {/* Desktop Nav Items */}
