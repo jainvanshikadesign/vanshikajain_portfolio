@@ -2,48 +2,6 @@ import { Project, Experience, Skill, Software, Testimonial } from './types';
 
 export const projectsData: Project[] = [
   {
-    id: 'dore-spotify-case-study',
-    title: 'Doré × Spotify',
-    category: 'Case Study',
-    year: '2026',
-    imageUrl: '/Branding/Case_Study_2/cover.png',
-    description: "Doré × Spotify is a conceptual collaboration that brings together two everyday rituals — coffee and music. The campaign connects customers with curated playlists based on their moods through scannable Spotify Codes on coffee cup sleeves. It transforms an ordinary coffee break into a more personal, enjoyable and meaningful experience.",
-    sections: [
-      { heading: 'Project Description', body: "Doré × Spotify is a conceptual collaboration that brings together two everyday rituals — coffee and music. The campaign connects customers with curated playlists based on their moods through scannable Spotify Codes on coffee cup sleeves. It transforms an ordinary coffee break into a more personal, enjoyable and meaningful experience." },
-      { heading: 'Creative Fields', body: "Advertising · Graphic Design · Art Direction" },
-      { heading: 'Project Brief', body: "To conceptualise a collaboration between Doré Café and Spotify that connects coffee, music and human emotions through an interactive campaign." },
-      { heading: 'Consumer Insight', body: "We choose our coffee according to what we crave, just as we choose our music according to how we feel. Both become personal rituals that reflect our moods and emotions." },
-      { heading: 'Design Challenge', body: "To bring two distinct brands together in a way that feels natural, engaging and emotionally relevant, while maintaining their individual brand identities." },
-      { heading: 'Creative Solution', body: "A mood-based campaign where customers can scan the Spotify Code on their coffee cup sleeve or takeaway card to discover a playlist curated around how they feel. The experience extends beyond coffee, creating a personal connection through music." }
-    ],
-    client: 'Doré Café × Spotify',
-    role: 'Art Director & Graphic Designer',
-    duration: '15 days',
-    industry: 'Coffee & Music',
-    colors: ['#1DB954', '#F5E6D3', '#0B3D2E'],
-    typography: [],
-    beforeImg: '/Branding/Case_Study_2/slider-1.png',
-    afterImg: '/Branding/Case_Study_2/slider-2.png',
-    applications: [
-      { title: 'Tray & Playlist Card', imageUrl: '/Branding/Case_Study_2/e1.png' },
-      { title: 'Mood Card & Playlist', imageUrl: '/Branding/Case_Study_2/e2.png' },
-      { title: 'Cup Sleeve Codes', imageUrl: '/Branding/Case_Study_2/e3.png' },
-      { title: 'Scanning the Card', imageUrl: '/Branding/Case_Study_2/e4.png' },
-      { title: 'Nostalgia Mood Card', imageUrl: '/Branding/Case_Study_2/e5.png' },
-      { title: 'Takeaway Cup', imageUrl: '/Branding/Case_Study_2/e6.png' },
-      { title: 'Cup Sleeve Range', imageUrl: '/Branding/Case_Study_2/e7.png' },
-      { title: 'Scan to Play', imageUrl: '/Branding/Case_Study_2/e8.png' },
-      { title: 'Instagram Profile', imageUrl: '/Branding/Case_Study_2/e9.png' },
-      { title: 'Storefront & Menu Tags', imageUrl: '/Branding/Case_Study_2/e10.png' }
-    ],
-    mockups: [
-      { imageUrl: '/Branding/Case_Study_2/c2.png', alt: 'Insight' },
-      { imageUrl: '/Branding/Case_Study_2/c3.png', alt: 'Music is not only something we hear, it is a feeling we choose' },
-      { imageUrl: '/Branding/Case_Study_2/c4.png', alt: 'The tension' },
-      { imageUrl: '/Branding/Case_Study_2/c5.png', alt: 'Every mood has a playlist' }
-    ]
-  },
-  {
     id: 'duratech-branding',
     title: 'Duratech Branding',
     category: 'Branding',
